@@ -1,0 +1,15 @@
+a=int(input())
+b=int(input())
+add=a+b
+sub=a-b
+div=a/b
+modu=a%b
+floor=a//b
+mult=a*b
+power=a**2
+print(add)
+print(sub)
+print(div)
+print(modu)
+print(floor)
+print(mult)
